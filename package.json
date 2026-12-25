@@ -1,0 +1,13 @@
+{
+  "name": "ledger",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@duckdb/node-api": "^2.0.1-r.2",
+    "nodemailer": "^11.1.0"
+  }
+}
